@@ -3,11 +3,6 @@
 A single-binary **Piso WiFi** captive portal, native admin panel, and optional
 **PPPoE server** for OpenWrt routers.
 
-The server is written in C11, embeds its web UI (portal, admin panel, payment
-and support widgets) and SQLite into one static executable, and runs on port
-80 without uhttpd, PHP, or ucode. It is cross-compiled for MIPS, ARM, AArch64,
-x86, x86_64, RISC-V, and PowerPC routers.
-
 The one-command installer detects the router CPU, downloads the matching
 binary from the latest GitHub release, installs the `procd` service and
 database, and verifies that both the portal and admin page are up.
