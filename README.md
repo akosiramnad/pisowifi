@@ -1,4 +1,4 @@
-# Piso WiFi for OpenWrt (with PPPoE Server)
+# WiFi Vendo for OpenWrt (with PPPoE Server)
 
 A single-binary **Piso WiFi** captive portal, native admin panel, and optional
 **PPPoE server** for OpenWrt routers.
