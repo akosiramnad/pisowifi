@@ -179,7 +179,6 @@ deploy/
   rollback.sh          stop and disable the service
   seed.db              seed database for fresh installs
   uci2json.uc          UCI -> JSON helper
-  deploy.ps1           developer helper: build and copy to a test router over SSH
 ```
 
 Binaries and release helper files are attached to GitHub Releases rather than
